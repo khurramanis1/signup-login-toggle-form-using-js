@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up and Login Assignment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="buttons">
+        <button id="signup-btn" onclick="signup()">Sign Up</button>
+        <button id="login-btn" onclick="login()">Login</button>
+    </div>
+    <div class="signup" id="signup-form-container">
+        <h1>Sign Up</h1>
+        <form id="signup-form">
+            <input type="text" id="username" name="username" placeholder="Enter your name" required>
+            <br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <br>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            <br>
+            <button type="submit">Create Account</button>
+            <p>Already have an account? <a href="#login-form-container" id="login-link" onclick="login()">Login</a></p>
+        </form>
+    </div>
+    <div class="login" id="login-form-container">
+        <h1>Login</h1>
+        <form id="login-form">
+            <input type="email" id="login-email" name="email" placeholder="Enter your email" required>
+            <br>
+            <input type="password" id="login-password" name="password" placeholder="Enter your password" required>
+            <br>
+            <button type="submit">Login</button>
+            <p>Don't have an account? <a href="#signup-form-container" id="signup-link" onclick="signup()">Sign Up</a></p>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
